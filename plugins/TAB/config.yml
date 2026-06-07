@@ -1,0 +1,40 @@
+# =====================================================
+# TAB — PREMIUM BLACK/RED/WHITE EDITION
+# =====================================================
+
+config-version: 14
+
+primary-group-finding-list:
+  - "Владелец"
+  - "Администратор"
+  - "Куратор"
+  - "Модератор"
+  - "Хелпер"
+  - "Стажер"
+  - "default"
+
+permission-check-factor: 30
+permission-refresh-interval: 100
+use-folia-features: false
+
+header-footer:
+  enabled: true
+  header:
+    - "&8&m--------------&r &4⚔️ &fDUEL SERVER &4⚔️ &8&m--------------"
+    - "&7Добро пожаловать на премиальный дуэльный сервер"
+    - "&8&m------------------------------------------------"
+  footer:
+    - "&8&m------------------------------------------------"
+    - "&f🌐 Сайт: &4duel-server.ru"
+    - "&f💬 Discord: &4discord.gg/duels"
+    - "&f👥 Онлайн: &4%online%"
+    - "&8&m------------------------------------------------"
+
+scoreboard:
+  enabled: true
+  toggle-command: false
+  use-numbers: false
+  static-number: false
+  numbers:
+    - "1"
+    - "2"

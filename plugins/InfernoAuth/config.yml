@@ -1,0 +1,160 @@
+# =====================================================
+# INFERNOAUTH — PREMIUM BLACK/RED/WHITE EDITION
+# =====================================================
+
+general:
+  debug: false
+  auto-save-interval: 10
+
+performance:
+  thread-pool-size: 4
+  max-queue-size: 1000
+  monitor-tasks: false
+  cache:
+    user-cache-expiry: 30
+    language-cache-expiry: 60
+    max-cache-size: 10000
+
+sessions:
+  timeout-minutes: 1440
+  cleanup:
+    enabled: true
+    initial-delay-minutes: 5
+    period-minutes: 120
+    max-age-hours: 168
+  persistent: true
+  allow-concurrent: false
+
+timeout:
+  kick-timeout: 45000
+  high-online-threshold: 50
+  extended-timeout: 60000
+
+bruteforce:
+  global:
+    max-attempts: 20
+    block-duration: 10
+    reset-after: 60
+  per-player:
+    max-attempts: 5
+    ban-duration: 30
+    progressive-delay: true
+    base-delay: 1
+    max-delay: 30
+  whitelist: []
+  notify-admins: true
+
+session:
+  max-failed-attempts-notify: 5
+  expiry-duration-ms: 3600000
+
+password:
+  min-length: 4
+  require-special-chars: false
+  require-numbers: false
+
+auto-kick:
+  enabled: true
+  timeout-seconds: 30
+
+anti-bot:
+  max-attempts-per-ip: 3
+  reset-interval-ms: 300000
+  max-connections-per-second: 5
+  max-connections-per-minute: 50
+  min-connection-interval-ms: 100
+  enable-advanced-protection: true
+  enable-behavior-analysis: true
+  enable-fingerprint-tracking: true
+  scoring:
+    rapid-attempts: 50
+    ip-limit-exceeded: 60
+    decay-rate: 10
+    success-bonus: -50
+  advanced:
+    detect-similar-names: true
+    pattern-analysis: true
+    ml-features: false
+
+kick:
+  delay-seconds: 30
+
+captcha:
+  enabled: false
+
+security:
+  allow-fallback-login: false
+  ip-validation:
+    enabled: true
+    allow-private: true
+    block-proxies: false
+  encryption:
+    algorithm: "BCRYPT"
+    salt-length: 16
+    bcrypt-rounds: 12
+  rate-limiting:
+    enabled: true
+    requests-per-minute: 60
+    burst-size: 10
+
+spawn:
+  enabled: true
+  after-register:
+    enabled: true
+    world: "HubMap"
+    x: -926.0
+    y: 21.0
+    z: 380.0
+    yaw: 0.0
+    pitch: 0.0
+    safety-checks: true
+    fallback-world-spawn: true
+  after-login:
+    enabled: true
+    use-logout-location: false
+    world: "HubMap"
+    x: -926.0
+    y: 21.0
+    z: 380.0
+    yaw: 0.0
+    pitch: 0.0
+# ========== ПРЕМИУМ СООБЩЕНИЯ ==========
+messages:
+  prefix: "&8[&4✦&8] &f"
+
+  register:
+    usage: "&7❯ &cИспользование: &f/register <пароль> <пароль>"
+    success: "&7❯ &aРегистрация &8• &fАккаунт создан. Войдите: &f/login <пароль>"
+    already-registered: "&7❯ &cОшибка &8• &fВы уже зарегистрированы. Используйте &f/login"
+    password-mismatch: "&7❯ &cОшибка &8• &fПароли не совпадают"
+    weak-password: "&7❯ &cОшибка &8• &fПароль слишком слабый &8(мин. &f4 &8символа)"
+
+  login:
+    usage: "&7❯ &cИспользование: &f/login <пароль>"
+    success: "&7❯ &aДобро пожаловать &8• &f%player%"
+    wrong-password: "&7❯ &cНеверный пароль &8• &fОсталось попыток: &c%attempts%"
+    already-logged-in: "&7❯ &cОшибка &8• &fВы уже авторизованы"
+    not-registered: "&7❯ &cОшибка &8• &fВы не зарегистрированы. Используйте &f/register"
+    timeout: "&7❯ &cТаймаут &8• &fПерезайдите на сервер"
+    kicked: "&7❯ &cТаймаут &8• &fВы не авторизовались вовремя"
+    brute-force-detected: "&7❯ &cБлокировка &8• &fСлишком много попыток. Подождите &c%minutes% &fмин"
+
+  general:
+    reloaded: "&7❯ &aКонфиг перезагружен"
+    no-permission: "&7❯ &cНет прав"
+    player-not-found: "&7❯ &cИгрок не найден"
+    must-be-player: "&7❯ &cЭта команда только для игроков"
+    database-error: "&7❯ &cОшибка БД &8• &fСообщите администратору"
+
+  help:
+    header: "&8&m----------&r &4⚔️ &fINFERNOAUTH &4⚔️ &8&m----------"
+    footer: "&8&m----------------------------------------"
+    commands:
+      - "&f/register <пароль> <пароль> &8• &7Регистрация"
+      - "&f/login <пароль> &8• &7Вход на сервер"
+      - "&f/changepassword <старый> <новый> &8• &7Смена пароля"
+      - "&f/logout &8• &7Выход из аккаунта"
+
+  admin:
+    brute-force-warning: "&8[&4⚠&8] &cBruteForce &8• &f%player% &7пытается взломать &f%target%"
+    bot-detected: "&8[&4⚠&8] &cAntiBot &8• &f%player% &7заблокирован"

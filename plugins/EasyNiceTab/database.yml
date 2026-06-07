@@ -1,0 +1,22 @@
+# ==========================================
+# EasyNiceTab Database Configuration
+# ==========================================
+
+# Choose the storage type.
+# 'local' - Uses only the local config.yml (MySQL is disabled).
+# 'mysql' - Connects to MySQL/MariaDB to sync config.yml across multiple servers.
+storage_type: local
+
+mysql:
+  host: "XX.XX.XX.XX"
+  port: 3306
+  database: "easynicetab"
+  username: "root"
+  password: "password"
+
+  # Set to true if your database server requires an SSL connection.
+  # If you are hosting this locally or on a standard game host, 'false' is usually fine.
+  useSSL: false
+
+  # Note: You do not need to create any tables manually.
+  # The plugin will automatically create the 'easynicetab_sync' table if it doesn't exist.

@@ -1,0 +1,70 @@
+languages:
+  default: en
+en:
+  console-not-allowed: §cThis command can only be executed by players!
+  no-permission: §cYou do not have permission to use this command!
+  database-error: §cA database error occurred. Please contact an admin.
+  database-fallback: §eUsing fallback registration due to database error.
+  login-usage: '§cUsage: /login <password> [captcha]'
+  already-logged-in: §cYou are already logged in!
+  too-many-attempts: §cToo many failed attempts! You are temporarily banned.
+  not-registered: §cYou are not registered! Please use /register <password> <confirm-password>
+  register-prompt: §cPlease register using /register <password> <confirm-password>
+  login-prompt: §cPlease login using /login <password>
+  auto-login: §aYou have been automatically logged in!
+  wrong-password: §cIncorrect password!
+  login-success: §aSuccessfully logged in!
+  banned: §cYou are banned from this server!
+  login-required: §cYou must log in to move! Use /login <password>
+  register-usage: '§cUsage: /register <password> <confirm-password>'
+  already-registered: §cYou are already registered!
+  password-too-weak: §cPassword is too weak!
+  password-mismatch: §cPasswords do not match!
+  register-success: §aSuccessfully registered!
+  auto-kick-actionbar: '⏳ Please authenticate: %seconds% sec...'
+  auto-kick-kick-message: ⏳ Authentication timeout.
+  captcha-required: §cCaptcha required. Enter /login <password> <captcha>
+  captcha-wrong: §cIncorrect captcha! Try again.
+  reload-success: §aConfiguration reloaded successfully!
+  reload-failure: §cFailed to reload configuration. Check logs.
+  anti-bot-blocked: §cToo many attempts from your IP! Try again later.
+  session-notify: '§eAdmin notification: %player% has failed %attempts% login attempts.'
+  cleanup-success: §aSession cleanup completed successfully!
+  cleanup-failure: §cFailed to perform session cleanup. Check logs.
+  register-required: §cYou need to register! Use /register <password>
+ru:
+  console-not-allowed: §cЭта команда доступна только игрокам!
+  no-permission: §cУ вас нет прав для использования этой команды!
+  database-error: §cПроизошла ошибка базы данных. Обратитесь к администратору.
+  database-fallback: §eРегистрация выполнена по резервному сценарию из-за ошибки базы
+    данных.
+  login-usage: '§cИспользование: /login <пароль> [капча]'
+  already-logged-in: §cВы уже вошли в систему!
+  too-many-attempts: §cСлишком много попыток! Вы временно заблокированы.
+  not-registered: §cВы не зарегистрированы! Используйте /register <пароль> <подтверждение
+    пароля>
+  register-prompt: §cРегистрация обязательна для новых игроков.
+  login-prompt: §cПожалуйста, войдите в систему с помощью /login <пароль>
+  auto-login: §aВы автоматически вошли в систему!
+  wrong-password: §cНеверный пароль!
+  login-success: §aВы успешно вошли в систему!
+  banned: §cВы заблокированы на этом сервере!
+  login-required: §cВы должны войти в систему, чтобы двигаться! Используйте /login
+    <пароль>
+  register-usage: '§cИспользование: /register <пароль> <подтверждение пароля>'
+  already-registered: §cВы уже зарегистрированы!
+  password-too-weak: §cПароль слишком слабый!
+  password-mismatch: §cПароли не совпадают!
+  register-success: §aВы успешно зарегистрированы!
+  auto-kick-actionbar: '⏳ Пожалуйста, аутентифицируйтесь: %seconds% сек...'
+  auto-kick-kick-message: ⏳ Тайм-аут аутентификации.
+  captcha-required: §cТребуется капча. Введите /login <пароль> <капча>
+  captcha-wrong: §cНеверная капча! Попробуйте снова.
+  reload-success: §aКонфигурация успешно перезагружена!
+  reload-failure: §cНе удалось перезагрузить конфигурацию. Проверьте логи.
+  anti-bot-blocked: §cСлишком много попыток с вашего IP! Попробуйте позже.
+  session-notify: '§eУведомление для админов: %player% провалил %attempts% попыток
+    входа.'
+  cleanup-success: §aОчистка сессий успешно завершена!
+  cleanup-failure: §cНе удалось выполнить очистку сессий. Проверьте логи.
+  register-required: §cВам нужно зарегистрироваться! Используйте /register <пароль>

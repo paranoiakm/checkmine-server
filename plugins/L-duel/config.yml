@@ -1,0 +1,117 @@
+# =====================================================
+# L-DUEL — PREMIUM BLACK/RED/WHITE EDITION
+# =====================================================
+
+language: ru
+prefix: "&8[&4⚔&8] &f"
+
+database:
+  type: sqlite
+  host: localhost
+  port: 3306
+  name: lduel
+  username: root
+  password: ""
+
+duel:
+  max-distance: 50
+  cooldown: 3
+  max-duration: 300
+  allowed-commands:
+    - msg
+    - tell
+    - whisper
+    - reply
+    - duel
+    - accept
+    - deny
+    - draw
+  on-draw-pvp: false
+
+queue:
+  enabled: true
+  max-party-size: 2
+
+scoreboard:
+  enabled: true
+  title: "&4&l✦ &fDUEL &4&l✦"
+  lines:
+    - "&8&m----------------"
+    - "&f🏆 Побед: &4%wins%"
+    - "&f💀 Поражений: &8%losses%"
+    - "&f📊 Рейтинг: &4%rating%"
+    - "&8&m----------------"
+
+arena:
+  default-arena-world: "ArenaMap"
+  restore-on-end: true
+  allow-block-breaking: false
+  allow-block-placing: false
+  clear-inventory: true
+  clear-effects: true
+  set-full-health: true
+  set-full-hunger: true
+  reset-xp: true
+
+kits:
+  default:
+    name: "&fСтандарт"
+    icon: DIAMOND_SWORD
+    items:
+      - "DIAMOND_SWORD"
+      - "BOW"
+      - "ARROW 64"
+      - "GOLDEN_APPLE 16"
+    armor:
+      - "DIAMOND_HELMET"
+      - "DIAMOND_CHESTPLATE"
+      - "DIAMOND_LEGGINGS"
+      - "DIAMOND_BOOTS"
+
+# ========== ПРЕМИУМ СООБЩЕНИЯ ==========
+messages:
+  duel-request-sent: "&7❯ &aВызов отправлен &8• &f%target%"
+  duel-request-received: "&7❯ &f%player% &7вызывает вас на дуэль &8• &f/duel accept %player%"
+  duel-request-expired: "&7❯ &cВызов истек"
+  duel-request-cancelled: "&7❯ &cВызов отменен"
+
+  duel-accept-self: "&7❯ &cНельзя вызвать самого себя"
+  duel-no-request: "&7❯ &cНет активного вызова от этого игрока"
+  duel-accepted: "&7❯ &aДуэль принята &8• &fТелепортация через &a3 &fсек"
+  duel-denied: "&7❯ &f%player% &cотклонил вызов"
+  duel-denied-sent: "&7❯ &cВы отклонили вызов от &f%player%"
+
+  duel-start: "&8&m----------&r &4⚔️ &fDUEL &4⚔️ &8&m----------\n&7Противник: &f%opponent%\n&7Кит: &f%kit%\n&8&m------------------------------------"
+  duel-end-win: "&7❯ &aПобеда &8• &f%player% &7одержал победу над &f%opponent%"
+  duel-end-loss: "&7❯ &cПоражение &8• &f%player% &7проиграл &f%opponent%"
+  duel-end-draw: "&7❯ &eНичья &8• &fБой окончен без победителя"
+  duel-end-victory: "&8&m----------&r &4🏆 &fVICTORY &4🏆 &8&m----------\n&7Противник: &f%opponent%\n&7Время: &f%time% сек\n&8&m------------------------------------"
+  duel-end-defeat: "&8&m----------&r &c💀 &fDEFEAT &c💀 &8&m----------\n&7Победитель: &f%winner%\n&7Время: &f%time% сек\n&8&m------------------------------------"
+
+  queue-join: "&7❯ &aОчередь &8• &fВы в очереди. Ожидание соперника..."
+  queue-leave: "&7❯ &cОчередь &8• &fВы вышли из очереди"
+  queue-found: "&7❯ &aСоперник найден &8• &fТелепортация..."
+  queue-full: "&7❯ &cОчередь заполнена &8• &fПопробуйте позже"
+  queue-already-in: "&7❯ &cВы уже в очереди"
+  queue-not-in: "&7❯ &cВы не в очереди"
+
+  draw-request: "&7❯ &eНичья &8• &f%player% &7предлагает ничью &8(&f/draw accept&8)"
+  draw-accept: "&7❯ &eНичья принята &8• &fБой окончен"
+  draw-deny: "&7❯ &cНичья отклонена"
+
+  error-cooldown: "&7❯ &cКулдаун &8• &fПодождите &c%seconds% &fсек"
+  error-not-online: "&7❯ &cИгрок не в сети"
+  error-no-arena: "&7❯ &cНет доступных арен &8• &fСообщите администратору"
+  error-in-duel: "&7❯ &cВы уже в дуэли"
+  error-target-in-duel: "&7❯ &f%player% &cуже в дуэли"
+  error-same-player: "&7❯ &cНельзя вызвать самого себя"
+  error-world-not-allowed: "&7❯ &cЗдесь нельзя вызывать на дуэль"
+
+  admin:
+    arena-created: "&7❯ &aАрена создана &8• &f%arena%"
+    arena-deleted: "&7❯ &cАрена удалена &8• &f%arena%"
+    arena-saved: "&7❯ &aАрена сохранена &8• &f%arena%"
+    spawn-set: "&7❯ &aСпавн установлен"
+    spawn-invalid: "&7❯ &cНеверная позиция спавна"
+    reloaded: "&7❯ &aКонфиг перезагружен"
+    no-permission: "&7❯ &cНет прав"

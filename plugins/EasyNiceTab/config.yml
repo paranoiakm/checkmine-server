@@ -1,0 +1,84 @@
+# ==========================================
+# EasyNiceTab v1.2 - Advanced Visual Config
+# ==========================================
+
+# This block is active when animation_enabled: false
+# (PlayersLine) marks where the player list will appear
+Normal TAB:
+  - "&8&m-------&r &b&lMY SERVER &8&m-------"
+  - "              &7Welcome back, &f(name)&7!"
+  - "(PlayersLine)"
+  - "&3World: &f(world)  &eOnline: &f(ple)"
+  - "&8&m--------------------------"
+
+# Legacy mode — simple header/footer text at top and bottom of the tab
+Use Old Tab Type: false
+header: "&aWelcome, (name)!"
+footer-left: "&ePing: (ping)"
+footer-right: "&bPlayers: (ple) &dWorld: (world)"
+
+settings:
+  # Set to false to disable animation and use the "Normal TAB" block above instead.
+  # This now works correctly from config — no need to edit code.
+  animation_enabled: true
+
+  # Animation speed in ticks (20 ticks = 1 second).
+  # You can write any number you want, e.g.:
+  #   2  = very fast (2 ticks)
+  #   5  = fast (5 ticks = 0.25s)
+  #   10 = medium (10 ticks = 0.5s)
+  #   20 = slow (20 ticks = 1s)
+  #   40 = very slow (40 ticks = 2s)
+  animation_speed_ticks: 10
+
+frames:
+  1:
+    - "&e&l> &6&lMY SERVER &e&l<"
+    - "&7You are playing on &fMyServer"
+    - "(PlayersLine)"
+    - "&ePing: &f(ping)ms"
+    - "&bVisit: &3www.example.com"
+  2:
+    - "&6&l> &6&lMY SERVER &6&l<"
+    - "&7You are playing on &fMyServer"
+    - "(PlayersLine)"
+    - "&6Ping: &f(ping)ms"
+    - "&bVisit: &3www.example.com"
+  3:
+    - "&6&l> &6&lMY SERVER &6&l<"
+    - "&2Yo&7u are playing on &fMyServer"
+    - "(PlayersLine)"
+    - "&6Ping: &f(ping)ms"
+    - "&bVisit: &3www.example.com"
+  4:
+    - "&6&l> &6&lMY SERVER &6&l<"
+    - "&7Yo&2u are &7playing on &fMyServer"
+    - "(PlayersLine)"
+    - "&6Ping: &f(ping)ms"
+    - "&bVisit: &3www.example.com"
+  5:
+    - "&6&l> &6&lMY SERVER &6&l<"
+    - "&7You are &2play&7ing on &fMyServer"
+    - "(PlayersLine)"
+    - "&6Ping: &f(ping)ms"
+    - "&bVisit: &3www.example.com"
+  6:
+    - "&6&l> &6&lMY SERVER &6&l<"
+    - "&7You are play&2ing &7on &fMyServer"
+    - "(PlayersLine)"
+    - "&6Ping: &f(ping)ms"
+    - "&bVisit: &3www.example.com"
+  7:
+    - "&6&l> &6&lMY SERVER &6&l<"
+    - "&7You are playi&2ng on &fMyServer"
+    - "(PlayersLine)"
+    - "&6Ping: &f(ping)ms"
+    - "&bVisit: &3www.example.com"
+  8:
+    - "&6&l> &6&lMY SERVER &6&l<"
+    - "&7You are playing on &6MyServer"
+    - "(PlayersLine)"
+    - "&6Ping: &f(ping)ms"
+    - "&bVisit: &3www.example.com"
+
+# Placeholders: (name), (ping), (ple), (world)

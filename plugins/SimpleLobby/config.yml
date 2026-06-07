@@ -1,0 +1,146 @@
+# SimpleLobby Config — CheckMine
+
+protection-worlds:
+  enabled: false
+  worlds:
+  - lobby
+compass-item:
+  enabled: true
+  slot: 4
+  material: COMPASS
+  name: §e§lTeleporter
+  lore:
+  - §7Right-click to open teleport menu
+  - §8» §7Navigate between worlds
+cosmetics-item:
+  enabled: true
+  slot: 0
+visibility-item:
+  enabled: true
+  slot: 8
+double-jump:
+  enabled: true
+  power: 1.2
+teleport-items:
+- ENDER_PEARL;§a§lSurvival;§7Click to teleport to Survival;SURVIVAL
+- DIAMOND_SWORD;§b§lPvP;§7Click to teleport to PvP Arena;PVP
+- ENDER_CHEST;§d§lCreative;§7Click to teleport to Creative;CREATIVE
+- NETHER_STAR;§e§lLobby;§7Click to return to Lobby;LOBBY
+teleport-locations:
+  survival:
+    world: world_survival
+    x: 0.5
+    y: 100
+    z: 0.5
+    yaw: 0
+    pitch: 0
+  pvp:
+    world: world_pvp
+    x: 0.5
+    y: 100
+    z: 0.5
+    yaw: 0
+    pitch: 0
+  creative:
+    world: world_creative
+    x: 0.5
+    y: 100
+    z: 0.5
+    yaw: 0
+    pitch: 0
+  lobby:
+    world: world
+    x: 0.5
+    y: 100
+    z: 0.5
+    yaw: 0
+    pitch: 0
+tablist:
+  enabled: true
+  header:
+  - §e§lSimpleLobby
+  - §7Welcome §f%player%
+  footer:
+  - ''
+  - '§7Online: §e%online%'
+  - §eexample.net
+scoreboard:
+  enabled: true
+  title: §e§lSimpleLobby
+  lines:
+  - §7
+  - '§fName: §e%player%'
+  - '§fOnline: §e%online%'
+  - §7
+  - §eexample.net
+  
+  # MOTD options
+  motd:
+    enabled: true
+    
+    line1: §l§e⬢ §f§eSimpleLobby §e⬢ §8| §f§e❤ §eCozy Community Server
+    line2: §7Click to join! §8| §e%online%§7/§e%max% online §8| §eLobby-1.21
+    
+    hover:
+    - §eWelcome to SimpleLobby!
+    - §7▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔
+    - §f🎮 §eMinigames & Events
+    - §f✨ §eDaily Rewards
+    - §f⚡ §ePerformance optimized
+    - §f🛡 §eFair & secure
+motd:
+  enabled: true
+  line1: §l§e⬢ §f§eSimpleLobby §e⬢ §8| §f§e❤ §eCozy Community Server
+  line2: §7Click to join! §8| §e%online%§7/§e%max% online §8| §eLobby-1.21
+  hover:
+  - §eWelcome to SimpleLobby!
+  - §7▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔
+  - §f🎮 §eMinigames & Events
+  - §f✨ §eDaily Rewards
+  - §f⚡ §ePerformance optimized
+  - §f🛡 §eFair & secure
+teleport-to-spawn-on-join: true
+clear-inventory-on-join: true
+fill-inventory-with-glass: false
+
+join-quit-messages:
+  enabled: true
+  join: '&8[&a+&8] &f%player% &7присоединился'
+  quit: '&8[&c-&8] &f%player% &7покинул сервер'
+
+protection:
+  disable-damage: true
+  disable-hunger: true
+  disable-fire: true
+  disable-fall-damage: true
+  disable-item-drop: true
+  disable-item-pickup: true
+
+# ЭТО САМОЕ ВАЖНОЕ — НАСТРОЙКИ ДЛЯ КАЖДОГО МИРА
+world-settings:
+  AuthMap:
+    clear-inventory-on-join: true
+    clear-armor-on-join: true
+    keep-inventory-on-death: false
+    game-mode: ADVENTURE
+    allow-pvp: false
+  HubMap:
+    clear-inventory-on-join: true
+    clear-armor-on-join: true
+    keep-inventory-on-death: false
+    game-mode: ADVENTURE
+    allow-pvp: false
+  ArenaMap:
+    clear-inventory-on-join: false
+    clear-armor-on-join: false
+    keep-inventory-on-death: true
+    game-mode: SURVIVAL
+    allow-pvp: true
+
+spawn-location:
+  world: AuthMap
+  x: -926.0
+  y: 21.0
+  z: 380.0
+  yaw: 0.0
+  pitch: 0.0

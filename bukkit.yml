@@ -1,0 +1,42 @@
+settings:
+  minimum-api: none
+  use-map-color-cache: true
+  compatibility:
+    allow-old-keys-in-registry: false
+    enum-compatibility-mode: false
+  allow-end: false
+  allow-nether: false
+  warn-on-overload: true
+  permissions-file: permissions.yml
+  update-folder: update
+  plugin-profiling: false
+  connection-throttle: 4000
+  query-plugins: false
+  deprecated-verbose: default
+  shutdown-message: Server closed. Bye!
+  reload-permissions: false
+
+spawn-limits:
+  monsters: 0 # Отключаем мобов везде
+  animals: 0
+  water-animals: 0
+  water-ambient: 0
+  water-underground-creature: 0
+  axolotls: 0
+  ambient: 0
+
+chunk-gc:
+  period-in-ticks: 600
+  load-threshold: 0
+
+ticks-per:
+  autosave: 6000
+  animal-spawns: 400
+  monster-spawns: 400
+  water-spawns: 400
+  water-ambient-spawns: 400
+  water-underground-creature-spawns: 400
+  axolotl-spawns: 400
+  ambient-spawns: 400
+
+aliases: now-in-commands.yml

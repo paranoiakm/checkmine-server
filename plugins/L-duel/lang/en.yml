@@ -1,0 +1,156 @@
+﻿# English Language File for Duel Plugin
+
+# General Messages
+prefix: "&6[Duel] "
+no-permission: "&cYou don't have permission to use this command."
+player-not-found: "&cPlayer not found: {0}"
+command-only-player: "&cThis command can only be used by players."
+duel-self-challenge: "&cYou cannot duel yourself!"
+
+# Duel Command Messages
+duel-command-usage: "&cUsage: /duel [accept|deny|stats|help] or /duel <player>"
+duel-help-title: "&6&lDuel Commands:"
+duel-help-1: "&e/duel &7- Open duel menu"
+duel-help-2: "&e/duel accept &7- Accept a duel request"
+duel-help-3: "&e/duel deny &7- Deny a duel request"
+duel-help-4: "&e/duel stats [player] &7- View duel statistics"
+duel-help-5: "&e/duel help &7- Show this help page"
+duel-help-6: "&e/duel <player> &7- Send a duel request to a specific player"
+
+# Duel Menu Messages
+duel-menu-title: "Duel Menu"
+duel-menu-join-queue: "&aJoin Duel Queue"
+duel-menu-leave-queue: "&cLeave Duel Queue"
+duel-menu-stats: "&eYour Statistics"
+duel-menu-active-duels: "&6Active Duels: &e{0}"
+
+# Queue Messages
+queue-joined: "&aYou have joined the duel queue!"
+queue-left: "&cYou have left the duel queue!"
+already-in-queue: "&cYou are already in the duel queue!"
+not-in-queue: "&cYou are not in the duel queue!"
+
+# Duel Request Messages
+duel-request-sent: "&aDuel request sent to {0}!"
+duel-request-received: "&e{0} &ewants to duel you! &7(/duel accept &7or &c/duel deny&7)"
+duel-request-expired: "&cDuel request from {0} has expired."
+duel-request-accepted: "&aYou accepted the duel request from {0}!"
+duel-request-accepted-target: "&e{0} &eaccepted your duel request!"
+duel-request-denied: "&cYou denied the duel request from {0}."
+duel-request-denied-target: "&c{0} &cdenied your duel request."
+
+# Duel Start Messages
+duel-starting: "&6Duel starting against &e{0}&6!"
+duel-countdown: "&eDuel begins in &6{0} &eseconds!"
+duel-started: "&6&lDUEL! &eFight!"
+duel-timeout: "&e&lTIMEOUT! &eThe duel ended in a draw due to time limit!"
+
+# Duel End Messages
+duel-won: "&6&lVICTORY! &eYou defeated &6{0}&e!"
+duel-lost: "&c&lDEFEAT! &cYou were defeated by &6{0}&c!"
+duel-tie: "&e&lDRAW! &eThe duel ended in a tie!"
+
+# Item Collection Messages
+item-collection-period: "&eYou have &6{0} seconds &eto collect items. You will be teleported afterward."
+item-collection-restricted: "&eYou can only collect items during this period. Other interactions are disabled."
+teleport-after-duel: "&eItem collection time has ended. Teleporting you to the spawn point..."
+
+# Draw Command Messages
+draw-request-sent: "&eYou have requested a draw. Waiting for your opponent to agree..."
+draw-request-received: "&eYour opponent has requested a draw. Use /draw to agree."
+draw-agreed: "&aDraw agreed! The duel will end in a tie."
+draw-not-in-duel: "&cYou are not in a duel!"
+draw-opponent-offline: "&cYour opponent is no longer online!"
+
+# Arena Boundary Messages
+arena-block-place-restricted: "&cYou cannot place blocks outside the arena!"
+arena-block-break-restricted: "&cYou cannot break blocks outside the arena!"
+arena-command-restricted: "&cYou cannot use that command during a duel!"
+arena-movement-restricted: "&cYou cannot move during the duel countdown!"
+arena-inventory-restricted: "&cYou cannot interact with your inventory during a duel!"
+
+# Player Leave Messages
+player-left-during-duel: "&c{0} left the game during the duel!"
+player-won-by-default: "&6&lVICTORY! &eYou won because your opponent left the game!"
+
+# Stats Messages
+stats-title: "&6&lDuel Statistics for {0}"
+stats-total: "&eTotal Duels: &6{0}"
+stats-won: "&aWon: &6{0}"
+stats-lost: "&cLost: &6{0}"
+stats-ratio: "&eWin Ratio: &6{0}%"
+
+# Arena Messages
+arena-not-ready: "&cArena is not ready!"
+arena-no-available: "&cNo arenas available!"
+
+# Admin Messages
+admin-reload: "&aConfiguration reloaded!"
+admin-arena-created: "&aArena &e{0} &acreated!"
+admin-arena-deleted: "&cArena &e{0} &cdeleted!"
+admin-arena-list: "&6Available Arenas: &e{0}"
+admin-duel-already-in: "&cYou are already in a duel!"
+admin-duel-no-pending: "&cYou don't have any pending duel requests."
+admin-usage-main: "&cUsage: /duel admin <arena|spectate|watch|forcestop|reload|setspawn> [args...]"
+admin-replay-not-available: "&cReplay system not available."
+admin-unknown-command: "&cUnknown admin command. Use /duel help for help."
+admin-usage-arena: "&cUsage: /duel admin arena <create|delete|list|setspawn1|setspawn2|save|watch> [args...]"
+admin-usage-arena-create: "&cUsage: /duel admin arena create <name>"
+admin-wand-required: "&cYou must select two positions with the duel wand first! Use /duelwand to get the wand."
+admin-temp-arena-created: "&aTemporary arena '{0}' created successfully!"
+admin-set-spawn-instructions: "&eNow set spawn points using:"
+admin-set-spawn1-instruction: "&e  /duel admin arena setspawn1 {0}"
+admin-set-spawn2-instruction: "&e  /duel admin arena setspawn2 {0}"
+admin-save-instructions: "&eThen save the arena when ready:"
+admin-save-instruction: "&e  /duel admin arena save {0}"
+admin-arena-exists: "&cAn arena with that name already exists!"
+admin-arena-not-found: "&cArena not found: {0}"
+admin-usage-arena-delete: "&cUsage: /duel admin arena delete <name>"
+admin-temp-arena-not-found: "&cTemporary arena not found: {0}"
+admin-spawn1-set: "&aSpawn point 1 set for arena '{0}'. Location: {1},{2},{3}"
+admin-spawn1-failed: "&cFailed to set spawn point 1 for arena '{0}'"
+admin-usage-setspawn1: "&cUsage: /duel admin arena setspawn1 <arena>"
+admin-spawn2-set: "&aSpawn point 2 set for arena '{0}'. Location: {1},{2},{3}"
+admin-spawn2-failed: "&cFailed to set spawn point 2 for arena '{0}'"
+admin-usage-setspawn2: "&cUsage: /duel admin arena setspawn2 <arena>"
+admin-usage-save: "&cUsage: /duel admin arena save <arena>"
+admin-save-missing-info: "&cCannot save arena '{0}' - missing required information:"
+admin-boundaries-not-set: "&c  - Arena boundaries not set"
+admin-spawn1-not-set: "&c  - Spawn point 1 not set (/duel admin arena setspawn1 {0})"
+admin-spawn2-not-set: "&c  - Spawn point 2 not set (/duel admin arena setspawn2 {0})"
+admin-arena-saved: "&aArena '{0}' saved successfully and is now active!"
+admin-arena-save-failed: "&cFailed to save arena '{0}'"
+admin-usage-watch: "&cUsage: /duel admin arena watch <arena>"
+admin-arena-not-in-use: "&cThat arena is not currently in use."
+admin-watching-arena: "&aYou are now watching arena '{0}'."
+admin-unknown-arena-command: "&cUnknown arena command. Use create, delete, list, or watch."
+admin-usage-spectate: "&cUsage: /duel admin spectate <player>"
+admin-player-not-in-duel: "&cThat player is not currently in a duel."
+admin-spectating-player: "&aYou are now spectating {0}'s duel."
+admin-usage-watch-arena: "&cUsage: /duel admin watch <arena>"
+admin-config-reloaded: "&aConfiguration and language files reloaded successfully!"
+admin-spawn-set: "&aGlobal spawn point set to your current location!"
+admin-spawn-location: "&eWorld: {0} X: {1} Y: {2} Z: {3}"
+admin-usage-forcestop: "&cUsage: /duel admin forcestop <arena>"
+admin-duel-stopped: "&aDuel in arena {0} has been forcefully stopped."
+
+# Replay System Messages
+replay-list-header: "&6--- Duel Replays ---"
+replay-list-entry: "&e- {0}"
+replay-list-footer: "&6--------------------"
+replay-not-found: "&cReplay not found: {0}"
+replay-starting: "&aStarting replay: {0}"
+replay-info: "&ePlayers: {0} vs {1}"
+replay-winner: "&eWinner: {0}"
+replay-duration: "&eDuration: {0} seconds"
+replay-playback-not-implemented: "&cReplay playback not yet implemented."
+replay-deleted: "&aReplay deleted: {0}"
+replay-none-available: "&cNo replays available."
+replay-already-playing: "&cA replay is already playing!"
+replay-start: "&aStarting replay of duel between {player1} and {player2}"
+replay-player-damage: "&c{player} took damage: {message}"
+replay-player-death: "&4{player} died!"
+replay-chat-message: "&f[{player}] {message}"
+replay-command-use: "&7{player} used command: {command}"
+replay-end-winner: "&6Replay ended. Winner: {winner}"
+replay-end-draw: "&6Replay ended in a draw."
